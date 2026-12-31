@@ -1,0 +1,27 @@
+body {  margin: 0;
+  background-color: rgb(19, 112, 112);
+}
+table, th, td {
+    border: 1px solid black;
+    border-collapse: collapse;
+    text-align: center;
+}
+th{
+  color:yellow
+}
+td{
+  color:rgb(255, 3, 125)
+}
+li{
+  text-align: center;
+}
+
+table {
+    margin: 0 auto;
+    width:100%;
+}
+h1 {
+  width: fit-content;   /* or max-width: 600px */
+  margin: 0 auto;
+  text-align: center;
+}

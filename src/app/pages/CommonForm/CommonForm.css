@@ -1,0 +1,32 @@
+.greenbtn{
+ color : white;
+ background-color: green;
+ justify-self: end; 
+ }
+.redbtn{
+ color : white;
+ background-color: red;
+ justify-self: start;
+}
+.formdiv{
+ display:grid;
+ grid-row-gap: 1rem;
+ grid-column-gap: 1rem;
+grid-template-columns: max-content 300px;
+justify-content: center;
+}
+
+.formdiv label{
+    justify-self: end;
+}
+
+form, pre{
+  width: fit-content;
+  margin-inline: auto;
+}
+
+p{
+    color:red;
+    grid-column: span 2;
+    justify-self: center;
+}

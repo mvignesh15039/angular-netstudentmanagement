@@ -1,0 +1,32 @@
+<form autocomplete="off" (submit)="Apicallmethod($event)">
+        <h1>{{ btntext() +' Student' | titlecase }}</h1>
+
+    <div class="formdiv">
+    <label>Name</label>
+    <input type="text" [formField]="_form.name">
+    @if(_form.name().touched() && _form.name().invalid()){
+        @for(error of _form.name().errors();track error){
+             <p>{{error.message}}</p>
+        }
+    }
+
+    <label>Standard</label>
+    <input type="text" (keydown)="maxlengthchecker($event,2)" [formField]="_form.standard">
+    @if(_form.standard().touched()&& _form.standard().invalid()){
+        @for(error of _form.standard().errors();track error){
+             <p>{{error.message}}</p>
+        }
+    }
+    <label>Phone</label>
+    <input type="text" (keydown)="maxlengthchecker($event,10)" [formField]="_form.phonenumber">
+    @if(_form.phonenumber().touched()&& _form.phonenumber().invalid()){
+        @for(error of _form.phonenumber().errors();track error){
+             <p>{{error.message}}</p>
+        }
+    }
+        <button class="greenbtn">{{btntext()}}</button>
+    <button type="button" class="redbtn" (click)="clearForm()">Cancel</button>
+    </div>
+
+</form>
+<pre>{{ _modelobj() | json }}</pre>

@@ -1,0 +1,39 @@
+.headernav{
+
+    border : 5px solid black;
+    background-color:grey;
+   display:flex;
+   align-items:flex-start;
+   justify-content:center;
+
+   position:sticky;
+   top:0;
+
+}
+
+.headerul{
+     list-style: none; 
+padding-left: 10px;
+display:flex;
+    gap: 12px 20px; /* row-gap column-gap */
+    /* border : 5px solid rgb(82, 35, 136); */
+ width:100%;
+}
+.headerul li{
+    border : 5px solid rgb(136, 35, 50);
+    border-radius: 10px;
+    display: block;
+   cursor: pointer;
+    flex :1;
+}
+.headerul li:active{
+ transform: scale(0.9);
+}
+.content {
+  padding: 20px;
+}
+.headerul li.active {
+  background-color: rgb(136, 35, 50);
+  color: white;
+  font-weight: bold;
+}
